@@ -1,0 +1,16 @@
+h1 {
+  color: red;
+  font-size: medium;
+}
+h2 {
+  color: purple;
+  font-size: medium;
+}
+p {
+  color: darkmagenta;
+  font-size: small;
+}
+figcaption {
+  color: blue;
+  font-size: medium;
+}
